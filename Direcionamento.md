@@ -1,8 +1,8 @@
-Welcome to the nestjs-studying-project wiki!
+# Welcome to the nestjs-studying-project wiki!
 
-Pré-requisitos
+## Pré-requisitos
 Certifique-se de que Node.js (> = 10.13.0, exceto para v13) está instalado em seu sistema operacional.
 
-Configuração
+## Configuração
 npm i -g @nestjs/cli
 nest new project-name
